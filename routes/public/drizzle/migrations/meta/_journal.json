@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798184257705,
+      "tag": "0000_tabrik_ai_bot_schema",
+      "breakpoints": true
+    }
+  ]
+}
